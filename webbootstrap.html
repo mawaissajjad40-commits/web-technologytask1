@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Lab Project</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="#">MyWebsite</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Web Design</a></li>
+            <li><a class="dropdown-item" href="#">Development</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Search Form -->
+      <form class="d-flex ms-3">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-primary">Search</button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="bg-primary text-white text-center p-5">
+  <div class="container">
+    <h1>Welcome to Bootstrap Lab</h1>
+    <p>This is a responsive website using Bootstrap 5</p>
+    <button class="btn btn-light" onclick="showAlert()">Click Me</button>
+  </div>
+</section>
+
+<!-- Alert shown by JS -->
+<div class="container mt-3">
+  <div id="customAlert"></div>
+</div>
+
+<!-- ================= SERVICES (3 CARDS) ================= -->
+<section class="container mt-5">
+  <div class="row text-center">
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Service 1</h5>
+          <p class="card-text">Bootstrap card example.</p>
+          <a href="#" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Service 2</h5>
+          <p class="card-text">Bootstrap responsive card.</p>
+          <a href="#" class="btn btn-success">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Service 3</h5>
+          <p class="card-text">Another card example.</p>
+          <a href="#" class="btn btn-danger">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ALERTS ================= -->
+<div class="container mt-5">
+  <div class="alert alert-success alert-dismissible fade show">
+    Success Alert!
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+
+  <div class="alert alert-warning alert-dismissible fade show">
+    Warning Alert!
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+
+  <div class="alert alert-danger alert-dismissible fade show">
+    Error Alert!
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+</div>
+
+<!-- ================= REGISTRATION FORM ================= -->
+<section class="container mt-5">
+  <h2>Registration Form</h2>
+
+  <form>
+    <div class="mb-3">
+      <label>Name</label>
+      <input type="text" class="form-control is-valid">
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control is-invalid">
+    </div>
+
+    <div class="mb-3">
+      <label>Password</label>
+      <input type="password" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label>Confirm Password</label>
+      <input type="password" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label>Gender:</label><br>
+      <input type="radio" name="gender"> Male
+      <input type="radio" name="gender" class="ms-3"> Female
+    </div>
+
+    <div class="mb-3">
+      <label>Hobbies:</label><br>
+      <input type="checkbox"> Sports
+      <input type="checkbox" class="ms-3"> Music
+      <input type="checkbox" class="ms-3"> Reading
+    </div>
+
+    <button class="btn btn-primary">Submit</button>
+    <button type="reset" class="btn btn-secondary">Reset</button>
+
+  </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  <p>© 2026 Bootstrap Lab Project | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function showAlert(){
+  document.getElementById("customAlert").innerHTML =
+  '<div class="alert alert-info alert-dismissible fade show">Button Clicked Successfully! <button class="btn-close" data-bs-dismiss="alert"></button></div>';
+}
+</script>
+
+</body>
+</html>
